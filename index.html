@@ -160,7 +160,7 @@ const P=[
 ['White Burgundy','Hoops',['white','burgundy']],['White Evergreen','Hoops',['white','evergreen']],['White Gold','Hoops',['white','gold']],['White Kelly','Hoops',['white','kelly']],['White Light Blue','Hoops',['white','ltblue']],['White Navy','Hoops',['white','navy']],['White Orange','Hoops',['white','orange']],['White Pink','Hoops',['white','pink']],['White Purple','Hoops',['white','purple']],['White Red','Hoops',['white','red']],['White Royal','Hoops',['white','royal']],
 ['Burgundy with Gold and White','Team Stripe',['burgundy','gold']],['Navy with Green and White','Team Stripe',['navy','green']],['Red with Navy and White','Team Stripe',['red','navy']],
 ['Rainbow','Rainbow',['black']]
-].map(([n,s,c,v])=>({n,s,c:c.map(k=>C[k]),v,slug:n.toLowerCase().replace(/[^a-z]+/g,'-'),price:s==='Rainbow'?88:116}));
+].map(([n,s,c,v])=>({n,s,c:c.map(k=>C[k]),v,slug:n.toLowerCase().replace(/[^a-z]+/g,'-'),price:125}));
 const bySlug=Object.fromEntries(P.map(p=>[p.slug,p]));
 function sw(p){const[a,b]=p.c,W='#f6f5f0';
  if(p.s==='Solid')return a;
@@ -179,7 +179,7 @@ home:()=>`
   <h1>At Number 8, we make the world's finest rugby shirts&hellip; right here in the USA!</h1>
   <p>Our rugby shirts are tightly knitted from fine yarn-dyed cotton, giving a heavyweight but very soft jersey. Every one is pre-washed, pre-shrunk and finished with traditional rubber buttons.</p>
   <div class="btns"><a class="btn" href="#shirts">Shop shirts</a><a class="btn ghost" href="#story">Why "Number 8"?</a></div>
-  <p class="note" style="margin-top:14px">$116 each. Made to order in the USA.</p>
+  <p class="note" style="margin-top:14px">$125 each. Made to order in the USA.</p>
  </div>
  <div class="trio">
   <figure>${shirt(bySlug['gold-navy'],'Photo of Alex')}<figcaption>Alex in navy and gold hoops</figcaption></figure>
@@ -220,7 +220,7 @@ home:()=>`
 shirts:f=>`
 <section class="wrap">
  <h1>${f==='Rainbow'?'The rainbow shirt':'All shirts'}</h1>
- <p>${f==='Rainbow'?'Our black rugby with a rainbow chest band. $88, made to order.':'Every shirt is $116, made to order in sizes XS to XXL, for men and women.'}</p>
+ <p>${f==='Rainbow'?'Our black rugby with a rainbow chest band. $125, made to order.':'Every shirt is $125, made to order in sizes XS to XXL, for men and women.'}</p>
  <div class="chips" role="group" aria-label="Filter by style">${['All','Solid','Hoops','Team Stripe','Rainbow'].map(s=>`<button type="button" data-f="${s}" aria-pressed="${(f||'All')===s}">${s}</button>`).join('')}</div>
  <div class="grid4" id="grid">${P.filter(p=>!f||f==='All'||p.s===f).map(card).join('')}</div>
  <p class="note" style="margin-top:20px">Embroidery for display only. Ask about additional colors.</p>
