@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Number 8 rugby shirts rebuild</title>
+<meta name="claude:search" content="A rebuilt website mockup for Number 8, a small American maker of classic rugby shirts. Visitors browse solid, hoops, team stripe and rainbow shirts shown as photo placeholders, open a shirt page, pick a size and add it to a cart. It keeps a vintage 2010s look: red number 8 logo, navy band with folder tabs and italic serif headings on a white linen ground.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--red:#b3121f;--navy:#1b3f8f;--deep:#12306e;--ink:#1d2f5c;--bg:#fbfbf8;--line:#d9d9d2;--serif:'Libre Baskerville',Georgia,serif;--sans:'Source Sans 3',Arial,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color:var(--ink);font:16px/1.65 var(--serif);overflow-x:clip;background:var(--bg) repeating-linear-gradient(0deg,rgba(0,0,0,.018) 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,rgba(0,0,0,.015) 0 1px,transparent 1px 4px)}
+a{color:var(--navy)}
+img,svg{display:block}
+.wrap{max-width:1140px;margin-inline:auto;padding-inline:18px}
+/* masthead */
+.mast{position:relative;height:200px}
+.band{position:absolute;top:66px;left:calc(50% - 50vw);width:100vw;height:34px;background:var(--navy);border-top:4px solid var(--red);border-bottom:2px solid #fff;box-shadow:0 2px 0 var(--red)}
+.logo{position:absolute;left:18px;top:0;text-decoration:none;color:var(--red);z-index:2}
+.word{position:absolute;top:18px;left:0;font:700 42px/1 var(--serif);letter-spacing:-.5px}
+.eight{position:absolute;left:188px;top:6px;width:118px;height:180px}
+.tag{position:absolute;left:330px;top:116px;margin:0;font:italic 700 34px/1.1 var(--serif);color:var(--navy)}
+.tabs{position:absolute;right:18px;top:35px;display:flex;gap:4px;z-index:1}
+.tabs a{display:block;padding:8px 22px 7px;background:#fff;border:1px solid #c9c9c2;border-bottom:0;border-radius:14px 14px 0 0;font:italic 700 15px/1 var(--serif);color:var(--navy);text-decoration:none}
+.tabs a:hover,.tabs a:focus-visible{color:var(--red)}
+.tabs a[aria-current]{color:var(--red)}
+.cartbtn{position:absolute;right:18px;top:4px;height:30px;font:600 15px var(--sans);background:none;border:0;color:var(--navy);cursor:pointer;padding:0;z-index:1}
+.cartbtn b{display:inline-block;min-width:20px;padding:0 6px;border-radius:10px;background:var(--red);color:#fff;font-size:12px;text-align:center;margin-left:6px}
+.strip{background:var(--deep);color:#fff;font:700 15px/1.3 var(--sans);text-align:center;padding:7px 12px}
+@media(max-width:820px){
+ .mast{height:auto;display:flex;flex-wrap:wrap;align-items:flex-start;padding-top:4px}.band{top:50px;height:26px}
+ .logo{position:relative;left:0;display:flex;align-items:flex-start;flex:none}
+ .word{position:static;font-size:30px;margin-top:10px}
+ .eight{position:static;width:80px;height:124px;margin-left:4px}
+ .tag{position:static;flex:1 1 120px;align-self:flex-end;margin:0 0 8px 12px;font-size:19px;line-height:1.15}
+ .tabs{position:static;flex-basis:100%;gap:4px;padding:12px 90px 0 0;margin-top:6px;border-bottom:3px solid var(--navy)}
+ .tabs a{padding:10px 14px 8px;font-size:15px}
+ .cartbtn{top:auto;bottom:8px;right:18px;height:32px}
+}
+@media(max-width:360px){.word{font-size:26px}.eight{width:70px;height:108px}.band{top:44px}.tag{font-size:17px}}
+/* sections */
+main{min-height:60vh}
+section{padding:56px 0}
+section h2{margin-bottom:24px}
+h1,h2,h3{font-family:var(--serif);color:var(--navy);line-height:1.12;margin:0 0 .5em}
+h1{font-size:clamp(30px,4.4vw,48px);font-style:italic}
+h2{font-size:clamp(26px,3.2vw,36px);font-style:italic}
+h3{font-size:19px}
+p{margin:0 0 1em;max-width:66ch}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:48px;align-items:center}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:start}
+.trio figure{margin:0;text-align:center}
+.trio figcaption{font:13px/1.35 var(--sans);color:#5a5f6b;margin-top:8px;text-align:left}
+.ph{position:relative;aspect-ratio:4/5;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:#e8e7e2;color:#9a9ca3;border-radius:6px;overflow:hidden}
+.ph span{font:600 14px var(--sans)}
+.ph i{position:absolute;left:0;right:0;bottom:0;height:12px}
+.trio .ph{aspect-ratio:3/4}
+.item .ph{aspect-ratio:1}.item .ph svg{display:none}.item .ph i{height:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 24px;border-radius:24px;background:var(--red);color:#fff;font:700 16px var(--sans);text-decoration:none;border:0;cursor:pointer}
+.btn:hover{background:#8f0d18}
+.btn.ghost{background:transparent;color:var(--navy);border:2px solid var(--navy)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.note{font:14px/1.5 var(--sans);color:#5a5f6b}
+.facts{background:var(--navy);color:#fff}
+.facts .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px}
+.facts b{display:block;font:italic 700 30px/1.1 var(--serif);color:#fff;margin-bottom:6px}
+.facts span{font:15px/1.45 var(--sans);color:#dfe6f7}
+.styles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.card{display:block;text-decoration:none;color:inherit}
+.card:hover h3{text-decoration:underline}
+.card h3{margin:12px 0 2px;font-size:16px;font-style:normal}
+.card .s{font:14px var(--sans);color:#5a5f6b}
+.card .s b{color:var(--red)}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 24px}
+.two{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:6px;padding:22px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.chips button{min-height:40px;padding:0 16px;border-radius:20px;border:1.5px solid var(--navy);background:#fff;color:var(--navy);font:600 15px var(--sans);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--navy);color:#fff}
+.prod{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+.prod .big .ph i{height:16px}
+.price{font:700 26px var(--sans);color:var(--red);margin:4px 0 14px}
+label{display:block;font:600 14px var(--sans);margin:14px 0 6px}
+select,input{width:100%;min-height:46px;font:16px var(--sans);padding:0 12px;border:1px solid #b8bac2;border-radius:6px;background:#fff;color:#1b1b1b}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 90px;gap:12px}
+ul.ticks{padding:0;list-style:none;font:15px/1.5 var(--sans);margin:18px 0}
+ul.ticks li{padding-left:22px;position:relative;margin:4px 0}
+ul.ticks li::before{content:"";position:absolute;left:2px;top:.55em;width:9px;height:9px;border-radius:50%;background:var(--red)}
+.sizes{margin-top:10px;font:15px var(--sans)}.sizes summary{cursor:pointer;color:var(--navy);font-weight:600;min-height:44px;display:flex;align-items:center}
+.sizes table{border-collapse:collapse;width:100%;max-width:360px;margin:4px 0 8px}.sizes th,.sizes td{text-align:left;padding:6px 10px;border-bottom:1px solid var(--line)}
+.crumb{font:14px var(--sans);margin-bottom:14px}
+.story p{font-size:17px}
+.sign{font:italic 700 20px var(--serif)}
+.signup{display:flex;gap:10px;flex-wrap:wrap}
+.signup input{flex:1 1 220px}
+footer{border-top:4px solid var(--red);background:var(--navy);color:#dfe6f7;font:14px/1.6 var(--sans);padding:28px 0;margin-top:30px}
+footer a{color:#fff}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+:focus-visible{outline:3px solid #f0b400;outline-offset:2px}
+/* cart drawer */
+.drawer{position:fixed;inset:0 0 0 auto;width:min(380px,100vw);background:#fff;box-shadow:-8px 0 30px rgba(0,0,0,.18);transform:translateX(105%);transition:transform .2s;z-index:20;display:flex;flex-direction:column;font-family:var(--sans)}
+.drawer.open{transform:none}
+.drawer header{display:flex;justify-content:space-between;align-items:center;padding:16px 18px;background:var(--navy);color:#fff}
+.drawer header button{background:none;border:0;color:#fff;font-size:26px;cursor:pointer;min-width:44px;min-height:44px}
+.items{flex:1;overflow:auto;padding:10px 18px}
+.item{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid #eee;font-size:15px}
+.item button{background:none;border:0;color:var(--red);cursor:pointer;min-height:44px;font:600 14px var(--sans)}
+.drawer .foot{padding:16px 18px;border-top:1px solid #eee}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--deep);color:#fff;font:600 15px var(--sans);padding:10px 18px;border-radius:22px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:30}
+.toast.on{opacity:1}
+@media(max-width:900px){.styles,.grid4{grid-template-columns:repeat(3,minmax(0,1fr))}.facts .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.hero,.two,.prod{grid-template-columns:minmax(0,1fr)}.hero,.two,.prod{gap:28px}.styles,.grid4{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px}section{padding:36px 0}section h2{margin-bottom:18px}.trio{gap:8px}.facts .grid{gap:20px}.row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.row>:last-child{grid-column:1/-1}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap mast">
+  <div class="band" aria-hidden="true"></div>
+  <a class="logo" href="#home" aria-label="Number 8 home">
+   <span class="word">number</span>
+   <svg class="eight" viewBox="0 0 100 152" aria-hidden="true"><ellipse cx="50" cy="38" rx="29" ry="27" fill="none" stroke="#b3121f" stroke-width="17"/><ellipse cx="50" cy="104" rx="38" ry="38" fill="none" stroke="#b3121f" stroke-width="19"/></svg>
+  </a>
+  <p class="tag">american made rugby shirts</p>
+  <button class="cartbtn" id="cartOpen" type="button">Cart <b id="count">0</b></button>
+  <nav class="tabs" id="tabs" aria-label="Main">
+   <a href="#shirts">Shirts</a><a href="#story">Our story</a><a href="#contact">Contact</a>
+  </nav>
+ </div>
+ <div class="strip">You may find a less expensive shirt, but you won't find a better one!</div>
+</header>
+
+<main id="main"></main>
+
+<footer>
+ <div class="wrap">
+  <div>Copyright &copy; 2010-2026 Number 8 Rugby Shirts. All rights reserved.<br>Preview mockup: gray boxes are placeholders for Whit's shirt photos.</div>
+  <div>Call (555) 555-0123 &middot; <a href="https://www.facebook.com/Number-8-Rugby-Shirts-130091780380534/">Find us on Facebook</a></div>
+ </div>
+</footer>
+
+<aside class="drawer" id="drawer" aria-label="Cart">
+ <header><strong>Your cart</strong><button type="button" id="cartClose" aria-label="Close cart">&times;</button></header>
+ <div class="items" id="items"></div>
+ <div class="foot">
+  <p style="display:flex;justify-content:space-between;font-weight:700;margin:0 0 10px"><span>Subtotal</span><span id="sub">$0</span></p>
+  <button class="btn" style="width:100%" type="button" id="checkout">Checkout</button>
+  <p class="note" id="checkNote" style="margin:10px 0 0" hidden>In the live site this button goes to the store's checkout (Shopify, Square, PayPal or WooCommerce). Nothing is charged in this preview.</p>
+ </div>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const C={black:'#1d1d1f',burgundy:'#6d1a2b',heather:'#a9aaad',navy:'#1d2b4f',red:'#b3121f',royal:'#2251b5',white:'#f6f5f0',gold:'#e3ac1e',gray:'#8d9096',green:'#1f6b45',orange:'#e2671b',pink:'#ec8fb4',purple:'#5b2d8e',evergreen:'#1d4a35',kelly:'#2a9d4a',ltblue:'#8cc2ea'};
+const P=[
+['Black','Solid',['black']],['Burgundy','Solid',['burgundy']],['Heather','Solid',['heather']],['Navy','Solid',['navy']],['Red','Solid',['red']],['Royal','Solid',['royal']],['White','Solid',['white']],
+['Gold Burgundy','Hoops',['gold','burgundy']],['Gold Navy','Hoops',['gold','navy']],['Gray Navy','Hoops',['gray','navy']],['Green Navy','Hoops',['green','navy']],['Navy Burgundy','Hoops',['navy','burgundy']],['Orange Black','Hoops',['orange','black']],['Pink Navy','Hoops',['pink','navy']],['Purple Black','Hoops',['purple','black']],['Red Navy','Hoops',['red','navy']],['Vertical','Hoops',['navy','white'],'v'],
+['White Burgundy','Hoops',['white','burgundy']],['White Evergreen','Hoops',['white','evergreen']],['White Gold','Hoops',['white','gold']],['White Kelly','Hoops',['white','kelly']],['White Light Blue','Hoops',['white','ltblue']],['White Navy','Hoops',['white','navy']],['White Orange','Hoops',['white','orange']],['White Pink','Hoops',['white','pink']],['White Purple','Hoops',['white','purple']],['White Red','Hoops',['white','red']],['White Royal','Hoops',['white','royal']],
+['Burgundy with Gold and White','Team Stripe',['burgundy','gold']],['Navy with Green and White','Team Stripe',['navy','green']],['Red with Navy and White','Team Stripe',['red','navy']],
+['Rainbow','Rainbow',['black']]
+].map(([n,s,c,v])=>({n,s,c:c.map(k=>C[k]),v,slug:n.toLowerCase().replace(/[^a-z]+/g,'-'),price:s==='Rainbow'?88:116}));
+const bySlug=Object.fromEntries(P.map(p=>[p.slug,p]));
+function sw(p){const[a,b]=p.c,W='#f6f5f0';
+ if(p.s==='Solid')return a;
+ if(p.s==='Rainbow')return `linear-gradient(${a} 0 30%,#e4312b 30% 37%,#f28b20 37% 44%,#f6d32d 44% 51%,#3aa655 51% 58%,#2c6fd1 58% 65%,#7a3fb0 65% 72%,${a} 72%)`;
+ if(p.s==='Team Stripe')return `linear-gradient(${a} 0 34%,${W} 34% 40%,${b} 40% 60%,${W} 60% 66%,${a} 66%)`;
+ return `repeating-linear-gradient(${p.v?'90deg':'180deg'},${a} 0 9px,${b} 9px 18px)`}
+const CAM='<svg viewBox="0 0 24 24" width="34" height="34" aria-hidden="true"><path d="M4 7h3l2-2.5h6L17 7h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12.5" r="3.6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>';
+function shirt(p,label){return `<div class="ph" role="img" aria-label="Placeholder for ${label||'a photo of the '+p.n+' rugby shirt'}">${CAM}${label?`<span>${label}</span>`:''}<i style="background:${sw(p)}"></i></div>`}
+function ph(label){return `<div class="ph" role="img" aria-label="Placeholder for ${label}">${CAM}<span>${label}</span></div>`}
+const card=p=>`<a class="card" href="#shirt-${p.slug}">${shirt(p)}<h3>${p.n}</h3><div class="s">${p.s} &middot; <b>$${p.price}</b></div></a>`;
+const $=i=>document.getElementById(i);
+const pages={
+home:()=>`
+<section class="wrap hero">
+ <div>
+  <h1>At Number 8, we make the world's finest rugby shirts&hellip; right here in the USA!</h1>
+  <p>Our rugby shirts are tightly knitted from fine yarn-dyed cotton, giving a heavyweight but very soft jersey. Every one is pre-washed, pre-shrunk and finished with traditional rubber buttons.</p>
+  <div class="btns"><a class="btn" href="#shirts">Shop shirts</a><a class="btn ghost" href="#story">Why "Number 8"?</a></div>
+  <p class="note" style="margin-top:14px">$116 each. Made to order in the USA.</p>
+ </div>
+ <div class="trio">
+  <figure>${shirt(bySlug['gold-navy'],'Photo of Alex')}<figcaption>Alex in navy and gold hoops</figcaption></figure>
+  <figure>${shirt(bySlug['red-navy'],'Photo of Rob')}<figcaption>Rob in navy and red hoops</figcaption></figure>
+  <figure>${shirt(bySlug['gold-burgundy'],'Photo of Aiden')}<figcaption>Aiden in burgundy and gold hoops</figcaption></figure>
+ </div>
+</section>
+<section class="facts"><div class="wrap grid">
+ <div><b>10.5 oz</b><span>Carded cotton with a dense, fine-gauge knit.</span></div>
+ <div><b>Yarn-dyed</b><span>Long-lasting, brilliant colors that stay bright.</span></div>
+ <div><b>Pre-shrunk</b><span>Pre-washed, so the fit you order is the fit you keep.</span></div>
+ <div><b>USA made</b><span>100% cotton with traditional rubber buttons.</span></div>
+</div></section>
+<section class="wrap">
+ <h2>Pick your style</h2>
+ <div class="styles">
+  ${[['Solid','navy','shirts'],['Hoops','green-navy','shirts'],['Team Stripe','navy-with-green-and-white','shirts'],['Rainbow','rainbow','rainbow']].map(([s,k,h])=>`<a class="card" href="#${h}" data-f="${s}">${shirt(bySlug[k])}<h3>${s}</h3><div class="s">${P.filter(p=>p.s===s).length} colors</div></a>`).join('')}
+ </div>
+</section>
+<section class="wrap">
+ <h2>Favorite colorways</h2>
+ <div class="grid4">${['gold-navy','red-navy','white-navy','green-navy','burgundy-with-gold-and-white','white-kelly','orange-black','heather'].map(s=>card(bySlug[s])).join('')}</div>
+ <div class="btns"><a class="btn ghost" href="#shirts">See all 32 shirts</a></div>
+</section>
+<section class="wrap two">
+ <div>
+  <h2>You may find a less expensive shirt, but you won't find a better one.</h2>
+  <p>Our shirts are beautiful, exceptionally well made and have long-lasting brilliant colors. We're confident you'll be pleased.</p>
+  <p class="note">In most cases we make our shirts to order, so please allow 2 to 3 weeks for delivery. Need it sooner? Get in touch, and we can rush it for a small fee.</p>
+ </div>
+ <div class="panel">
+  <h3>Join the mailing list</h3>
+  <p class="note">New colors and the odd sale, a few times a year.</p>
+  <form class="signup" id="signup"><input id="email" type="email" required placeholder="you@example.com" aria-label="Email address"><button class="btn" type="submit">Sign up</button></form>
+  <p class="note" id="signupMsg" hidden style="margin-top:10px">Thanks. In the live site this adds you to the list.</p>
+ </div>
+</section>`,
+shirts:f=>`
+<section class="wrap">
+ <h1>${f==='Rainbow'?'The rainbow shirt':'All shirts'}</h1>
+ <p>${f==='Rainbow'?'Our black rugby with a rainbow chest band. $88, made to order.':'Every shirt is $116, made to order in sizes XS to XXL, for men and women.'}</p>
+ <div class="chips" role="group" aria-label="Filter by style">${['All','Solid','Hoops','Team Stripe','Rainbow'].map(s=>`<button type="button" data-f="${s}" aria-pressed="${(f||'All')===s}">${s}</button>`).join('')}</div>
+ <div class="grid4" id="grid">${P.filter(p=>!f||f==='All'||p.s===f).map(card).join('')}</div>
+ <p class="note" style="margin-top:20px">Embroidery for display only. Ask about additional colors.</p>
+</section>`,
+story:()=>`
+<section class="wrap two story">
+ <div>
+  <h1>The story of Number 8</h1>
+  <p>Anyone familiar with rugby recognizes that the name of my company, Number 8 Rugby Shirts, honors the roots of the game.</p>
+  <p>Number 8 Rugby Shirts gets its name directly from the pitch. 15 positions make up one team in rugby, and each position has a corresponding mandatory number. The numbers start low, giving the biggest men, the hulking forwards, the lowest numbers 1 to 8. And go up in order giving the smallest men, the nimble backs, the highest numbers 9 to 15.</p>
+  <p>All of the positions have names, from the Loosehead Prop who wears number 1 to the Fullback who wears 15. All the positions except the number 8. He is simply, the 8 Man, or Number 8. The connection between the two halves of the team, the 8 Man must be a versatile player capable of tackling like a forward and carrying the ball like a back. Number 8 must be aggressive, and make his presence felt all over the pitch.</p>
+  <p>In my research, and this is the fun part, I discovered that in numerology, 8 represents prosperity and good will. How auspicious! My idea was that calling it Number 8 would honor the roots of rugby.</p>
+  <p class="sign">Cheers, Whit Hill</p>
+ </div>
+ <figure style="margin:0">${ph('Photo of Whit')}<figcaption class="note" style="margin-top:10px">Whit in Red with Navy and White Team Stripe</figcaption></figure>
+</section>`,
+contact:()=>`
+<section class="wrap two">
+ <div>
+  <h1>Contact us!</h1>
+  <p style="font:700 22px var(--serif)">555.555.0123<br>hello@example.com</p>
+  <p>Questions about sizing, colors, team orders or a rush order? Call or write, and we'll get back to you. We respond to all customer feedback.</p>
+  <ul class="ticks"><li>Shirts are made to order, so please allow 2 to 3 weeks.</li><li>Rush orders are possible for a small fee.</li><li>International shipping is quoted separately.</li><li>Because each shirt is made for you, we don't accept returns.</li></ul>
+ </div>
+ <div class="panel"><h3>Find us on Facebook</h3><p class="note">News, new colors and customer photos.</p><a class="btn" href="https://www.facebook.com/Number-8-Rugby-Shirts-130091780380534/">Visit our page</a></div>
+</section>`,
+shirt:p=>{const rel=P.filter(q=>q.s===p.s&&q!==p).slice(0,4);return `
+<section class="wrap">
+ <div class="crumb"><a href="#shirts">Shirts</a> &rsaquo; ${p.s}</div>
+ <div class="prod">
+  <div class="big">${shirt(p,'Photo of the '+p.n+' shirt')}</div>
+  <div>
+   <h1>${p.n} Rugby Shirt</h1>
+   <div class="note">${p.s}</div>
+   <div class="price">$${p.price}.00</div>
+   <form id="buy">
+    <div class="row">
+     <div><label for="size">Size</label><select id="size" required><option value="">Choose</option>${['XS','S','M','L','XL','XXL'].map(s=>`<option>${s}</option>`).join('')}</select></div>
+     <div><label for="fit">Fit</label><select id="fit"><option>Men's</option><option>Women's</option></select></div>
+     <div><label for="qty">Qty</label><input id="qty" type="number" min="1" max="50" value="1" inputmode="numeric"></div>
+    </div>
+    <details class="sizes"><summary>Size guide</summary><table><thead><tr><th>Size</th><th>Fits chest (in)</th></tr></thead><tbody>${[['XS','34 to 36'],['S','36 to 38'],['M','38 to 40'],['L','42 to 44'],['XL','46 to 48'],['XXL','50 to 52']].map(([a,b])=>`<tr><td>${a}</td><td>${b}</td></tr>`).join('')}</tbody></table><div class="note">Sample numbers. Whit's own measurements go here.</div></details>
+    <div class="btns"><button class="btn" type="submit">Add to cart</button></div>
+   </form>
+   <ul class="ticks"><li>100% cotton, 10.5 oz, yarn-dyed</li><li>Pre-washed and pre-shrunk</li><li>Traditional rubber buttons and white twill collar</li><li>Made to order in the USA: allow 2 to 3 weeks</li></ul>
+   <p class="note">Need it sooner? <a href="#contact">Ask about a rush</a> for a small fee.</p>
+  </div>
+ </div>
+</section>
+${rel.length?`<section class="wrap"><h2>More ${p.s.toLowerCase()} shirts</h2><div class="grid4">${rel.map(card).join('')}</div></section>`:''}`}
+};
+let cart=[];try{cart=JSON.parse(localStorage.getItem('n8cart')||'[]')}catch(e){}
+function save(){try{localStorage.setItem('n8cart',JSON.stringify(cart))}catch(e){}}
+function drawCart(){
+ $('count').textContent=cart.reduce((s,i)=>s+i.q,0);
+ $('items').innerHTML=cart.length?cart.map((i,k)=>{const p=bySlug[i.slug];return p?`<div class="item"><div>${shirt(p)}</div><div><strong>${p.n}</strong><br>${i.size}, ${i.fit}, qty ${i.q}</div><button type="button" data-k="${k}">Remove</button></div>`:''}).join(''):'<p class="note">Your cart is empty.</p>';
+ $('sub').textContent='$'+cart.reduce((s,i)=>s+(bySlug[i.slug]?.price||0)*i.q,0);
+}
+function toast(t){const e=$('toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),1800)}
+function route(){
+ const h=location.hash.slice(1)||'home';let html,tab=h;
+ if(h.startsWith('shirt-')&&bySlug[h.slice(6)]){html=pages.shirt(bySlug[h.slice(6)]);tab='shirts'}
+ else if(h==='rainbow')html=pages.shirts('Rainbow');
+ else if(h==='shirts')html=pages.shirts();
+ else html=(pages[h]||pages.home)();
+ if(tab==='rainbow')tab='shirts';
+ $('main').innerHTML=html;
+ document.querySelectorAll('#tabs a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+tab));
+ window.scrollTo(0,0);
+}
+document.addEventListener('click',e=>{
+ const f=e.target.closest('.chips button');
+ if(f){const s=f.dataset.f;document.querySelectorAll('.chips button').forEach(b=>b.setAttribute('aria-pressed',b===f));$('grid').innerHTML=P.filter(p=>s==='All'||p.s===s).map(card).join('');}
+ const r=e.target.closest('.item button');if(r){cart.splice(+r.dataset.k,1);save();drawCart()}
+});
+document.addEventListener('submit',e=>{
+ e.preventDefault();
+ if(e.target.id==='signup'){$('signupMsg').hidden=false;e.target.reset()}
+ if(e.target.id==='buy'){const slug=location.hash.slice(7),size=$('size').value;if(!size){$('size').focus();return}
+  cart.push({slug,size,fit:$('fit').value,q:Math.max(1,Math.min(50,+$('qty').value||1))});save();drawCart();$('drawer').classList.add('open');}
+});
+$('cartOpen').onclick=()=>$('drawer').classList.add('open');
+$('cartClose').onclick=()=>$('drawer').classList.remove('open');
+$('checkout').onclick=()=>$('checkNote').hidden=false;
+addEventListener('keydown',e=>{if(e.key==='Escape')$('drawer').classList.remove('open')});
+addEventListener('hashchange',route);
+route();drawCart();
+}
+</script>
+</body>
+</html>
