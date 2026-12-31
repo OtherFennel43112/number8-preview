@@ -56,6 +56,7 @@ p{margin:0 0 1em;max-width:66ch}
 .ph span{font:600 14px var(--sans)}
 .ph i{position:absolute;left:0;right:0;bottom:0;height:12px}
 .trio .ph{aspect-ratio:3/4}
+.tlink{display:block;text-decoration:none;color:inherit}.tlink:hover figcaption{text-decoration:underline}
 .item .ph{aspect-ratio:1}.item .ph svg{display:none}.item .ph i{height:8px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 24px;border-radius:24px;background:var(--red);color:#fff;font:700 16px var(--sans);text-decoration:none;border:0;cursor:pointer}
 .btn:hover{background:#8f0d18}
@@ -182,9 +183,9 @@ home:()=>`
   <p class="note" style="margin-top:14px">$125 each. Made to order in the USA.</p>
  </div>
  <div class="trio">
-  <figure>${shirt(bySlug['gold-navy'],'Photo of Alex')}<figcaption>Alex in navy and gold hoops</figcaption></figure>
-  <figure>${shirt(bySlug['red-navy'],'Photo of Rob')}<figcaption>Rob in navy and red hoops</figcaption></figure>
-  <figure>${shirt(bySlug['gold-burgundy'],'Photo of Aiden')}<figcaption>Aiden in burgundy and gold hoops</figcaption></figure>
+  <figure><a class="tlink" href="#shirt-gold-navy">${shirt(bySlug['gold-navy'],'Photo of Alex')}<figcaption>Alex in navy and gold hoops</figcaption></a></figure>
+  <figure><a class="tlink" href="#shirt-red-navy">${shirt(bySlug['red-navy'],'Photo of Rob')}<figcaption>Rob in navy and red hoops</figcaption></a></figure>
+  <figure><a class="tlink" href="#shirt-gold-burgundy">${shirt(bySlug['gold-burgundy'],'Photo of Aiden')}<figcaption>Aiden in burgundy and gold hoops</figcaption></a></figure>
  </div>
 </section>
 <section class="facts"><div class="wrap grid">
